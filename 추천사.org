@@ -1,4 +1,7 @@
- Programming in Haskell의 머릿글 원본
+원본은 이곳에 있습니다 http://kizoo.blogspot.com/2009/05/programming-in-haskell.html
+아래는 원본 그대로 발췌한 추천사입니다
+
+### Programming in Haskell의 머릿글 원본
 
 작년 12월 12일 즈음, 다음과 같은 편지를 받았다.
 
